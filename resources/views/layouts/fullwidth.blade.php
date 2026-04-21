@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
+
+    <head>
+        <meta charset="utf-8">  
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <!-- Tell the browser to be responsive to screen width -->
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="">
+        <meta name="author" content="">
+
+        <meta name="csrf-token" content="{{ csrf_token() }}">
+        <!-- Favicon icon -->
+        <link rel="icon" type="image/png" sizes="16x16" href="{{ asset('Images/icon.png') }}">
+        <link rel="shortcut icon" href="{{ asset('Images/icon.png') }}" type="image/x-icon">
+        <link rel="icon" href="{{ asset('Images/icon.png') }}" type="image/x-icon">
+        <title>Diamond Insurance Broker</title>
+        <!-- This page CSS -->
+        <!-- This page CSS -->
+
+        <link href="{{ asset('elitedesign/assets/node_modules/morrisjs/morris.css') }}" rel="stylesheet">
+
+        <!-- Custom CSS -->
+        <!--                 <link rel="stylesheet" href="{{ asset('css/dibstyle.css') }}">-->
+        <link href="{{ asset('elitedesign/dist/css/style.css') }}" rel="stylesheet">
+        <link href="{{ asset('css/customstyle.css') }}" rel="stylesheet">
+
+
+        <link rel="stylesheet" href="{{ asset('elitedesign/assets/node_modules/jqueryui/jquery-ui.min.css') }}">
+        <link rel="stylesheet" href="{{ asset('elitedesign/assets/node_modules/jqueryui/jquery-ui.theme.min.css') }}" />
+          <link href="{{ asset('elitedesign/assets/node_modules/select2/dist/css/select2.min.css') }}" rel="stylesheet" type="text/css" />
+  <link href="{{ asset('elitedesign/assets/node_modules/bootstrap/dist/css/bootstrap.min.css') }}" rel="stylesheet" type="text/css" />
+        <!-- Dashboard 1 Page CSS -->
+
+
+
+
+        @yield('customcss')
+
+        <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+        <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+        <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+    </head>
+
+    <body class="skin-blue fixed-layout" >
+        <!-- ============================================================== -->
+        <!-- Preloader - style you can find in spinners.css -->
+        <!-- ============================================================== -->
+        <div class="preloader">
+            <div class="loader">
+                <div class="loader__figure"></div>
+                <p class="loader__label">Loading...</p>
+            </div>
+        </div>
+        <!-- ============================================================== -->
+        <!-- Main wrapper - style you can find in pages.scss -->
+        <!-- ============================================================== -->
+        <div id="main-wrapper">
+            <!-- ============================================================== -->
+            <!-- Topbar header - style you can find in pages.scss -->
+            <!-- ============================================================== -->
+            <header class="topbar">
+                <nav class="navbar top-navbar navbar-expand-md navbar-dark">
+                    <!-- ============================================================== -->
+                    <!-- Logo -->
+                    <!-- ============================================================== -->
+                    <div class="navbar-header" >
+                        <a class="navbar-brand" href="{{ route('dashboard') }}" style="margin-left:50%">
+                            <!-- Logo icon --><b>
+                               <!--You can put here icon as well // <i class="wi wi-sunset"></i> //-->
+                                <!-- Dark Logo icon -->
+<!--                                <img src="{{ asset('elitedesign/assets/images/logo-icon.png') }}" alt="homepage" class="dark-logo" />-->
+                                <!-- Light Logo icon -->
+                                <!-- <img src="{{ asset('elitedesign/assets/images/logo-light-icon.png') }}" alt="homepage" class="light-logo" /> -->
+                            </b>
+                            <!--End Logo icon -->
+                            <!-- Logo text --><span>
+                                <!-- dark Logo text -->
+
+                                <!-- Light Logo text -->    
+                                <img src="{{ asset('elitedesign/assets/images/whitelogo.png') }}" class="light-logo" alt="homepage" style='height:60px'/></span> </a>
+                    </div>
+                    <!-- ============================================================== -->
+                    <!-- End Logo -->
+                    <!-- ============================================================== -->
+
+                </nav>
+            </header>
+            <!-- ============================================================== -->
+            <!-- End Topbar header -->
+            <!-- ============================================================== -->
+            <!-- ============================================================== -->
+            <!-- Left Sidebar - style you can find in sidebar.scss  -->
+            <!-- ============================================================== -->
+   
+            <!-- ============================================================== -->
+            <!-- End Left Sidebar - style you can find in sidebar.scss  -->
+            <!-- ============================================================== -->
+            <!-- ============================================================== -->
+            <!-- Page wrapper  -->
+            <!-- ============================================================== -->
+            <div class="page-wrapper" style="margin-left:0px!important">
+                <!-- ============================================================== -->
+                <!-- Container fluid  -->
+                <!-- ============================================================== -->
+                <div class="container-fluid">
+                    <!-- ============================================================== -->
+                    <!-- Bread crumb and right sidebar toggle -->
+                    <!-- ============================================================== -->
+
+                    <!-- ============================================================== -->
+                    <!-- Flash message box -->
+                     @yield('warningmessage')
+                    @include('layouts.flash-message')
+                    <!-- ============================================================== -->
+
+                    <!-- ============================================================== -->
+                    <!-- content box -->
+                    <div class="row">
+                             <div class="col-md-12 align-self-center">
+                            <h3 class="text-themecolor" style='color:#e46a76'>
+                                @yield('headtitle')
+                            </h3>
+                        </div>
+                        <div class="col-12">
+                            @yield('content')
+                        </div>
+
+                    </div>
+                    <!-- ============================================================== -->
+
+
+                    <!-- ============================================================== -->
+                    <!-- End Bread crumb and right sidebar toggle -->
+                    <!-- ============================================================== -->
+                    <!-- ============================================================== -->
+                    <!-- Info box -->
+                    <!-- ============================================================== -->
+
+                    <!-- ============================================================== -->
+                    <!-- End Info box -->
+                    <!-- ============================================================== -->
+                    <!-- ============================================================== -->
+                    <!-- Sales Chart and browser state-->
+                    <!-- ============================================================== -->
+
+                    <!-- ============================================================== -->
+                    <!-- End Sales Chart -->
+                    <!-- ============================================================== -->
+                    <!-- ============================================================== -->
+                    <!-- Feed and erning -->
+                    <!-- ============================================================== -->
+
+                    <!-- ============================================================== -->
+                    <!-- Review -->
+                    <!-- ============================================================== -->
+
+                    <!-- ============================================================== -->
+                    <!-- End Review -->
+                    <!-- ============================================================== -->
+                    <!-- ============================================================== -->
+                    <!-- Comment - chats -->
+                    <!-- ============================================================== -->
+                    <!-- ============================================================== -->
+                    <!-- End Comment - chats -->
+                    <!-- ============================================================== -->
+                    <!-- ============================================================== -->
+                    <!-- End Page Content -->
+                    <!-- ============================================================== -->
+                    <!-- ============================================================== -->
+                    <!-- Right sidebar -->
+                    <!-- ============================================================== -->
+                    <!-- .right-sidebar -->
+
+                    <!-- ============================================================== -->
+                    <!-- End Right sidebar -->
+                    <!-- ============================================================== -->
+                </div>
+                <!-- ============================================================== -->
+                <!-- End Container fluid  -->
+                <!-- ============================================================== -->
+            </div>
+            <!-- ============================================================== -->
+            <!-- End Page wrapper  -->
+            <!-- ============================================================== -->
+            <!-- ============================================================== -->
+            
+            <!-- ============================================================== -->
+            <!-- footer -->
+            <!-- ============================================================== -->
+            <footer class="footer" style="margin-left:10px !important">
+                <p>Copyright © {{ date('Y') }} &nbsp;  | &nbsp; Development: <a target="_blank" href="http://dbroker.com.sa">Diamond Insurance Broker</a> &nbsp; | &nbsp; Technical support: <a href="mailto:info@dbroker.com.sa">info@dbroker.com.sa</a></p>
+            </footer>
+            <!-- ============================================================== -->
+            <!-- End footer -->
+
+            
+        </div>
+
+        <!-- ============================================================== -->
+        <!-- End Wrapper -->
+        <!-- ============================================================== -->
+        <!-- ============================================================== -->
+        <!-- All Jquery -->
+        <!-- ============================================================== -->
+
+
+        <script src="{{ asset('elitedesign/assets/node_modules/jquery/jquery-3.2.1.min.js') }}"></script>
+
+        <script src="{{ asset('js/global/Underscore.min.js') }}"></script>
+        <script src="{{ asset('elitedesign/assets/node_modules/jqueryui/jquery-ui.min.js') }}"></script>
+
+        <!-- Bootstrap popper Core JavaScript -->
+        <script src="{{ asset('elitedesign/assets/node_modules/popper/popper.min.js') }}"></script>
+        <script src="{{ asset('elitedesign/assets/node_modules/bootstrap/dist/js/bootstrap.min.js') }}"></script>
+        <!-- slimscrollbar scrollbar JavaScript -->
+        <script src="{{ asset('elitedesign/dist/js/perfect-scrollbar.jquery.min.js') }} "></script>
+        <!--Wave Effects -->
+        <script src="{{ asset('elitedesign/dist/js/waves.js') }} "></script>
+        <!--Menu sidebar -->
+        <script src="{{ asset('elitedesign/dist/js/sidebarmenu.js') }}"></script>
+        <!--Custom JavaScript -->
+        <script src="{{ asset('elitedesign/dist/js/custom.js') }}"></script>
+        <script src="{{ asset('ckeditor/ckeditor.js') }}" type="text/javascript"></script>
+        <script src="{{ asset('ckeditor/adapters/jquery.js') }}" type="text/javascript"></script>
+        <!-- ============================================================== -->
+        @yield('customscript')
+
+
+
+
+        <!-- This page plugins -->
+        <!-- ============================================================== -->
+        <!--Sky Icons JavaScript -->
+        <script src="{{ asset('elitedesign/assets/node_modules/skycons/skycons.js') }}"></script>
+        <!--morris JavaScript -->
+
+
+        <script src="{{ asset('elitedesign/assets/node_modules/jquery-sparkline/jquery.sparkline.min.js') }}"></script>
+         <script src="{{ asset('elitedesign/assets/node_modules/select2/dist/js/select2.full.min.js') }}" type="text/javascript"></script>
+        <!-- Chart JS -->
+<!--        <script src="{{ asset('elitedesign/dist/js/dashboard4.js') }}"></script>-->
+
+<!--        <script src="{{ asset('js/global/jquery-ui.js') }}"></script>-->
+        <script src="{{ asset('js/elitemain2.js') }}"></script>
+        <script src="{{ asset('js/locale.js') }}"></script> 
+        <script src="{{ asset('js/elitemain.js') }}"></script>
+        <script src="{{ asset('js/global/jquery-dateformat.js') }}"></script>
+       
+
+        
+        @yield('pagescript')
+        @yield('innerpagescript')
+        <style>
+            .iframe-container {
+                overflow: hidden;
+                // Calculated from the aspect ration of the content (in case of 16:9 it is 9/16= 0.5625)
+                padding-top: 56.25%!important ;
+                position: relative!important;
+                max-height:1750 !important;
+                min-height:1000px !important;
+            }
+
+            .iframe-class {
+                border: 0!important;
+                height: 100%!important;
+                left: 0!important;
+                position: absolute!important;
+                top: 0!important;
+                width: 100%!important;
+            }
+            iframe{
+                overflow:hidden;
+            }
+            body {
+
+  font-size: 20px;
+  font-weight: 800;
+            line-height:2}
+        </style>
+
+    </body>
+
+</html>
